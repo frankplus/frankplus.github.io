@@ -796,6 +796,7 @@ h2 {
 }
 .obs-open img { width: 100%; height: 100%; object-fit: contain; transition: transform .6s cubic-bezier(.2,.8,.2,1); }
 .obs-open-cover img { object-fit: cover; object-position: 50% 45%; }
+.obs-open[data-photo="m31"] img { object-position: 50% 100%; } /* keep the signature in the bottom-right corner */
 .obs-open:hover img { transform: scale(1.025); }
 .obs-open::after {
   content: "full size ⤢";
