@@ -697,10 +697,14 @@
       alt: 'The partly eclipsed Sun as an orange crescent setting behind a line of trees' },
     { id: 'm31', title: 'Andromeda Galaxy (M31)', meta: 'November 2026 · Sky-Watcher 72ED + reducer · Nikon D5300 · Star Adventurer · 81 min integration · DeepSkyStacker, Siril',
       alt: 'The Andromeda Galaxy as a long tilted spiral with dark dust lanes, a small companion galaxy on either side, among dense stars' },
+    { id: 'm33', title: 'Triangulum Galaxy (M33)', meta: '4 December 2026 · Sky-Watcher 72ED · Nikon D5300 · Star Adventurer, guided with ZWO ASI662MC + Svbony SV165 · ~2 h integration',
+      alt: 'The Triangulum Galaxy as a small face-on spiral with loose pinkish-blue arms and a warm core, in a dense field of stars' },
     { id: 'moon', title: 'Waxing gibbous Moon', meta: '19 October 2026 · Sky-Watcher 72ED + reducer · Nikon D3500 · stacked in Siril', big: 1016,
       alt: 'Waxing gibbous Moon in sharp detail, with craters standing out along the terminator' },
     { id: 'moon-portrait', title: 'Reaching for the Moon', meta: '24 October 2026 · Sky-Watcher 72ED · Nikon D5300 · focus blend of 2 frames',
       alt: 'Silhouette of a person with long hair, seen from behind, pointing up at a nearly full Moon in a blue-grey evening sky' },
+    { id: 'gear', title: 'The rig', meta: 'Sky-Watcher 72ED · Svbony SV165 guide scope + ZWO ASI662MC · Nikon D5300 · Star Adventurer · Raspberry Pi 4B',
+      alt: 'The rig set up in a garden at night: a white Sky-Watcher 72ED refractor with a small guide scope and orange-capped ZWO camera alongside it, on a Star Adventurer mount with counterweight, a Nikon DSLR on the back and a Raspberry Pi in a yellow bag hanging from the tripod' },
   ];
   const photoIndex = new Map(PHOTOS.map((p, i) => [p.id, i]));
   const photoSrc = (id, size) => `assets/photos/${id}-${size}.jpg`;

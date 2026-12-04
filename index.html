@@ -301,9 +301,18 @@
     </header>
 
     <div class="dark-grid">
-      <div class="prose">
-        <p>Away from the keyboard I photograph the sky with a small kit: a Skywatcher 72ED refractor with a focal reducer, a Star Adventurer tracking mount, a Tamron 70–300 mm lens, and a Nikon D5300.</p>
-        <p>I also take portraits and long telephoto shots of the Moon rising behind people, and keep a drawer of Raspberry Pis and microcontrollers.</p>
+      <div class="prose kit">
+        <div class="kit-text">
+          <p>Away from the keyboard I photograph the sky with a small kit: a Skywatcher 72ED refractor with a 0.85× reducer and 2× and 3× Barlow lenses, riding on an original Star Adventurer tracking mount with no GoTo. Deep-sky frames go on an unmodified Nikon D5300, while a ZWO ASI662MC behind a Svbony SV165 guide scope keeps the mount on target. The same ZWO camera doubles as a planetary camera. For wide shots like the eclipse I use a Tamron 70–300 mm lens.</p>
+          <p>A Raspberry Pi 4B on the tripod runs the night: guiding, plate solving, planetary capture and DSLR control.</p>
+          <p>I also take portraits and long telephoto shots of the Moon rising behind people, and keep a drawer of Raspberry Pis and microcontrollers.</p>
+        </div>
+        <figure class="kit-photo">
+          <button class="obs-open obs-open-cover" type="button" data-photo="gear" aria-label="View the astrophotography rig full size">
+            <img src="assets/photos/gear-800.jpg" srcset="assets/photos/gear-800.jpg 800w, assets/photos/gear-1600.jpg 1600w" sizes="(max-width: 860px) 60vw, 240px" width="800" height="1422" loading="lazy" alt="The rig set up in a garden at night: a white Sky-Watcher 72ED refractor with a small guide scope and orange-capped ZWO camera alongside it, on a Star Adventurer mount with counterweight, a Nikon DSLR on the back and a Raspberry Pi in a yellow bag hanging from the tripod">
+          </button>
+          <figcaption class="mono">The rig, set up in the garden</figcaption>
+        </figure>
       </div>
 
       <aside class="tonight" aria-labelledby="tonight-h">
@@ -383,6 +392,25 @@
         </div>
       </article>
     </div>
+
+    <article class="obs obs-feature obs-feature-wide" aria-labelledby="obs-m33-h">
+      <button class="obs-open" type="button" data-photo="m33" aria-label="View Triangulum Galaxy full size">
+        <img src="assets/photos/m33-800.jpg" srcset="assets/photos/m33-800.jpg 800w, assets/photos/m33-1600.jpg 1600w" sizes="(max-width: 860px) 100vw, 680px" width="800" height="600" loading="lazy" alt="The Triangulum Galaxy as a small face-on spiral with loose pinkish-blue arms and a warm core, in a dense field of stars">
+      </button>
+      <div class="obs-body">
+        <p class="obs-cat mono">Messier 33 · 2.7 million light-years</p>
+        <h3 id="obs-m33-h">Triangulum Galaxy</h3>
+        <p>Andromeda's smaller neighbour, seen almost face-on. Its light is faint and spread out, so it took guided exposures adding up to about two hours.</p>
+        <dl class="obs-log mono">
+          <div><dt>Date</dt><dd>4 December 2026</dd></div>
+          <div><dt>Telescope</dt><dd>Sky-Watcher 72ED</dd></div>
+          <div><dt>Camera</dt><dd>Nikon D5300</dd></div>
+          <div><dt>Mount</dt><dd>Star Adventurer</dd></div>
+          <div><dt>Guiding</dt><dd>ZWO ASI662MC · Svbony SV165</dd></div>
+          <div><dt>Integration</dt><dd>~2 h total</dd></div>
+        </dl>
+      </div>
+    </article>
 
     <article class="obs obs-feature obs-feature-portrait" aria-labelledby="obs-portrait-h">
       <button class="obs-open obs-open-cover" type="button" data-photo="moon-portrait" aria-label="View Reaching for the Moon full size">

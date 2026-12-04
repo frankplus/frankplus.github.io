@@ -738,6 +738,11 @@ h2 {
 }
 .dark-grid .prose { font-size: var(--step-1); line-height: 1.55; }
 .dark-grid .sub-h { margin-top: 44px; }
+.kit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(150px, 0.5fr); gap: clamp(18px, 3vw, 32px); align-items: start; }
+.kit-text p:first-child { margin-top: 0; }
+.kit-photo { margin: 0; display: grid; gap: 8px; }
+.kit-photo .obs-open { aspect-ratio: 9 / 16; }
+.kit-photo figcaption { font-size: 0.7rem; color: var(--ink-dim); }
 .pipeline {
   list-style: none;
   margin: 0;
@@ -862,6 +867,10 @@ h2 {
 }
 .obs-pair .obs { display: grid; gap: 20px; }
 
+/* wide feature: landscape deep-sky frame */
+.obs-feature-wide { margin-top: 24px; align-items: center; }
+.obs-feature-wide .obs-open { aspect-ratio: 4 / 3; }
+
 /* portrait feature: mirrors the eclipse block, tall image on the right */
 .obs-feature-portrait { margin-top: 24px; grid-template-columns: minmax(0, 1fr) minmax(0, 0.75fr); align-items: center; }
 .obs-feature-portrait .obs-open { aspect-ratio: 2 / 3; order: 2; }
@@ -870,6 +879,7 @@ h2 {
 
 @media (max-width: 860px) {
   .dark-grid { grid-template-columns: minmax(0, 1fr); }
+  .kit { grid-template-columns: minmax(0, 1fr) minmax(120px, 0.45fr); }
   .obs-feature, .obs-pair { grid-template-columns: minmax(0, 1fr); }
   .obs-feature-portrait .obs-open { order: 0; }
 }
