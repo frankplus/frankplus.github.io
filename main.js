@@ -695,7 +695,7 @@
     { id: 'eclipse-sunset', title: 'Eclipsed sunset', meta: ECLIPSE_GEAR,
       desc: 'The Sun went down still partly eclipsed, a crescent sinking behind the trees.',
       alt: 'The partly eclipsed Sun as an orange crescent setting behind a line of trees' },
-    { id: 'm31', title: 'Andromeda Galaxy (M31)', meta: 'November 2026 · Sky-Watcher 72ED + reducer · Nikon D5300 · Star Adventurer · 81 min integration · DeepSkyStacker, Siril',
+    { id: 'm31', title: 'Andromeda Galaxy (M31)', meta: 'November–December 2026 · Sky-Watcher 72ED + reducer · Nikon D5300 · Star Adventurer · 257 frames, 3 h 30 min integration · Siril, GraXpert, StarNet',
       alt: 'The Andromeda Galaxy as a long tilted spiral with dark dust lanes, a small companion galaxy on either side, among dense stars' },
     { id: 'm33', title: 'Triangulum Galaxy (M33)', meta: '4 December 2026 · Sky-Watcher 72ED · Nikon D5300 · Star Adventurer, guided with ZWO ASI662MC + Svbony SV165 · ~2 h integration',
       alt: 'The Triangulum Galaxy as a small face-on spiral with loose pinkish-blue arms and a warm core, in a dense field of stars' },
