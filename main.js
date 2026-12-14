@@ -735,7 +735,19 @@
     $('#lb-title').textContent = p.title;
     $('#lb-meta').textContent = p.meta;
     $('#lb-count').textContent = `${lbPos + 1} / ${PHOTOS.length}`;
+    window.history.replaceState(null, '', `#photo=${p.id}`);
   }
+  function openFromHash() {
+    const m = location.hash.match(/^#photo=([\w-]+)$/);
+    if (!m || !photoIndex.has(m[1])) return;
+    showPhoto(photoIndex.get(m[1]));
+    if (!lightbox.open) lightbox.showModal();
+  }
+  lightbox.addEventListener('close', () => {
+    if (location.hash.startsWith('#photo=')) window.history.replaceState(null, '', location.pathname + location.search);
+  });
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
   $$('.obs-open').forEach((b) => b.addEventListener('click', () => {
     showPhoto(photoIndex.get(b.dataset.photo));
     if (!lightbox.open) lightbox.showModal();
