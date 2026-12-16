@@ -877,6 +877,10 @@ h2 {
 .obs-feature-portrait .obs-open-cover img { object-position: 50% 50%; }
 .obs-feature-portrait .obs-body { padding-inline: clamp(0px, 2vw, 20px); }
 
+/* tall feature: portrait deep-sky frame on the left, shown whole so the signature stays */
+.obs-feature-tall { margin-top: 24px; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1fr); align-items: center; }
+.obs-feature-tall .obs-open { aspect-ratio: 3 / 4; }
+
 @media (max-width: 860px) {
   .dark-grid { grid-template-columns: minmax(0, 1fr); }
   .kit { grid-template-columns: minmax(0, 1fr) minmax(120px, 0.45fr); }

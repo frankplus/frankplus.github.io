@@ -699,6 +699,8 @@
       alt: 'The Andromeda Galaxy as a long tilted spiral with dark dust lanes, a small companion galaxy on either side, among dense stars' },
     { id: 'm33', title: 'Triangulum Galaxy (M33)', meta: '4 December 2026 · Sky-Watcher 72ED · Nikon D5300 · Star Adventurer, guided with ZWO ASI662MC + Svbony SV165 · ~2 h integration',
       alt: 'The Triangulum Galaxy as a small face-on spiral with loose pinkish-blue arms and a warm core, in a dense field of stars' },
+    { id: 'm45', title: 'The Pleiades (M45)', meta: '15 December 2026 · Sky-Watcher 72ED + reducer · Nikon D5300 · Star Adventurer, guided · 234 frames, 2 h 31 min integration · Siril, GraXpert, StarNet',
+      alt: 'The Pleiades: a tight group of bright blue-white stars wrapped in wispy blue nebulosity, with faint grey dust spreading out across a dense star field' },
     { id: 'moon', title: 'Waxing gibbous Moon', meta: '19 October 2026 · Sky-Watcher 72ED + reducer · Nikon D3500 · stacked in Siril', big: 1016,
       alt: 'Waxing gibbous Moon in sharp detail, with craters standing out along the terminator' },
     { id: 'moon-portrait', title: 'Reaching for the Moon', meta: '24 October 2026 · Sky-Watcher 72ED · Nikon D5300 · focus blend of 2 frames',
