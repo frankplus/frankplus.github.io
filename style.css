@@ -908,6 +908,8 @@ h2 {
 .lb-figure figcaption { display: grid; gap: 4px; text-align: center; max-width: 70ch; }
 .lb-figure figcaption b { font-family: var(--display); font-weight: 600; font-variation-settings: "wdth" 88; font-size: 1.15rem; }
 .lb-figure figcaption span { color: #a9b2c7; }
+.lb-figure figcaption a { justify-self: center; padding: 4px 8px; color: #5fd3cf; }
+.lb-figure:has(#lb-full:not([hidden])) img { max-height: calc(100dvh - 224px); }
 .lb-btn {
   position: fixed;
   display: grid;

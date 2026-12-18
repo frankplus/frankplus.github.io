@@ -326,7 +326,7 @@
 
     <h3 class="sub-h">Observation log</h3>
 
-    <!-- Web copies live in assets/photos (800px, 1600px and a 240px thumb per photo); captions and gear are in PHOTOS in main.js. -->
+    <!-- Web copies live in assets/photos (800px, 1600px and a 240px thumb per photo, plus an optional full-size original); captions and gear are in PHOTOS in main.js. -->
     <article class="obs obs-feature" aria-labelledby="obs-eclipse-h">
       <button class="obs-open" type="button" data-photo="eclipse-totality" aria-label="View Totality full size">
         <img id="eclipse-main" src="assets/photos/eclipse-totality-800.jpg" srcset="assets/photos/eclipse-totality-800.jpg 800w, assets/photos/eclipse-totality-1600.jpg 1600w" sizes="(max-width: 860px) 100vw, 680px" width="800" height="800" alt="The Moon's black disc surrounded by the glowing white-gold corona during totality">
@@ -488,10 +488,10 @@
 <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
   <figure class="lb-figure">
     <img id="lb-img" alt="">
-    <figcaption><b id="lb-title"></b><span class="mono" id="lb-meta"></span></figcaption>
+    <figcaption><b id="lb-title"></b><span class="mono" id="lb-meta"></span><a class="mono" id="lb-full" target="_blank" rel="noopener" hidden>Open original ↗</a></figcaption>
   </figure>
   <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="Previous photo">←</button>
-  <button class="lb-btn lb-next" id="lb-next" type="button" aria-label="Next photo">→</button>
+  <button class="lb-btn lb-next" id="lb-next" type="button" autofocus aria-label="Next photo">→</button>
   <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="Close photo viewer">✕</button>
   <span class="lb-count mono" id="lb-count"></span>
 </dialog>

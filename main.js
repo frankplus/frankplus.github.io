@@ -677,35 +677,35 @@
 
   const ECLIPSE_GEAR = '12 August 2026 · Nikon D5300 · Tamron 70–300 mm';
   const PHOTOS = [
-    { id: 'eclipse-totality', title: 'Totality', meta: ECLIPSE_GEAR,
+    { id: 'eclipse-totality', full: 'png', title: 'Totality', meta: ECLIPSE_GEAR,
       desc: "The corona, the Sun's outer atmosphere, shows only while the Moon covers the whole disc.",
       alt: "The Moon's black disc surrounded by the glowing white-gold corona during totality" },
-    { id: 'eclipse-hdr', title: 'HDR corona', meta: `${ECLIPSE_GEAR} · HDR merge`,
+    { id: 'eclipse-hdr', full: 'png', title: 'HDR corona', meta: `${ECLIPSE_GEAR} · HDR merge`,
       desc: 'Several exposures merged so the bright inner corona and the faint outer streamers fit in one frame.',
       alt: 'HDR image of the solar corona, with long streamers radiating around the dark Moon' },
-    { id: 'eclipse-diamond-ring', title: 'Diamond ring', meta: ECLIPSE_GEAR,
+    { id: 'eclipse-diamond-ring', full: 'png', title: 'Diamond ring', meta: ECLIPSE_GEAR,
       desc: "A single point of sunlight at the Moon's edge, seconds from totality.",
       alt: "Diamond ring effect: one brilliant point of sunlight on the edge of the Moon's disc, in a red-orange glow" },
-    { id: 'eclipse-bailys-beads', title: "Baily's beads", meta: ECLIPSE_GEAR,
+    { id: 'eclipse-bailys-beads', full: 'png', title: "Baily's beads", meta: ECLIPSE_GEAR,
       desc: "Sunlight slipping through valleys on the Moon's edge, next to a pink prominence.",
       alt: "Baily's beads: bright points of sunlight along the edge of the Moon, with a pink prominence" },
-    { id: 'eclipse-sequence', title: 'The whole eclipse', meta: `${ECLIPSE_GEAR} · composite`, big: 1093,
+    { id: 'eclipse-sequence', full: 'png', title: 'The whole eclipse', meta: `${ECLIPSE_GEAR} · composite`, big: 1093,
       desc: 'The partial phases and totality composited into one frame, arcing down over the rooftops.',
       alt: 'Composite of the eclipse phases arcing down over rooftops and trees, from partial crescents to totality' },
-    { id: 'eclipse-sunset', title: 'Eclipsed sunset', meta: ECLIPSE_GEAR,
+    { id: 'eclipse-sunset', full: 'jpg', title: 'Eclipsed sunset', meta: ECLIPSE_GEAR,
       desc: 'The Sun went down still partly eclipsed, a crescent sinking behind the trees.',
       alt: 'The partly eclipsed Sun as an orange crescent setting behind a line of trees' },
-    { id: 'm31', title: 'Andromeda Galaxy (M31)', meta: 'November–December 2026 · Sky-Watcher 72ED + reducer · Nikon D5300 · Star Adventurer · 257 frames, 3 h 30 min integration · Siril, GraXpert, StarNet',
+    { id: 'm31', full: 'jpg', title: 'Andromeda Galaxy (M31)', meta: 'November–December 2026 · Sky-Watcher 72ED + reducer · Nikon D5300 · Star Adventurer · 257 frames, 3 h 30 min integration · Siril, GraXpert, StarNet',
       alt: 'The Andromeda Galaxy as a long tilted spiral with dark dust lanes, a small companion galaxy on either side, among dense stars' },
-    { id: 'm33', title: 'Triangulum Galaxy (M33)', meta: '4 December 2026 · Sky-Watcher 72ED · Nikon D5300 · Star Adventurer, guided with ZWO ASI662MC + Svbony SV165 · ~2 h integration',
+    { id: 'm33', full: 'jpg', title: 'Triangulum Galaxy (M33)', meta: '4 December 2026 · Sky-Watcher 72ED · Nikon D5300 · Star Adventurer, guided with ZWO ASI662MC + Svbony SV165 · ~2 h integration',
       alt: 'The Triangulum Galaxy as a small face-on spiral with loose pinkish-blue arms and a warm core, in a dense field of stars' },
-    { id: 'm45', title: 'The Pleiades (M45)', meta: '15 December 2026 · Sky-Watcher 72ED + reducer · Nikon D5300 · Star Adventurer, guided · 234 frames, 2 h 31 min integration · Siril, GraXpert, StarNet',
+    { id: 'm45', full: 'jpg', title: 'The Pleiades (M45)', meta: '15 December 2026 · Sky-Watcher 72ED + reducer · Nikon D5300 · Star Adventurer, guided · 234 frames, 2 h 31 min integration · Siril, GraXpert, StarNet',
       alt: 'The Pleiades: a tight group of bright blue-white stars wrapped in wispy blue nebulosity, with faint grey dust spreading out across a dense star field' },
-    { id: 'moon', title: 'Waxing gibbous Moon', meta: '19 October 2026 · Sky-Watcher 72ED + reducer · Nikon D3500 · stacked in Siril', big: 1016,
+    { id: 'moon', full: 'png', title: 'Waxing gibbous Moon', meta: '19 October 2026 · Sky-Watcher 72ED + reducer · Nikon D3500 · stacked in Siril', big: 1016,
       alt: 'Waxing gibbous Moon in sharp detail, with craters standing out along the terminator' },
-    { id: 'moon-portrait', title: 'Reaching for the Moon', meta: '24 October 2026 · Sky-Watcher 72ED · Nikon D5300 · focus blend of 2 frames',
+    { id: 'moon-portrait', full: 'jpg', title: 'Reaching for the Moon', meta: '24 October 2026 · Sky-Watcher 72ED · Nikon D5300 · focus blend of 2 frames',
       alt: 'Silhouette of a person with long hair, seen from behind, pointing up at a nearly full Moon in a blue-grey evening sky' },
-    { id: 'gear', title: 'The rig', meta: 'Sky-Watcher 72ED · Svbony SV165 guide scope + ZWO ASI662MC · Nikon D5300 · Star Adventurer · Raspberry Pi 4B',
+    { id: 'gear', full: 'jpg', title: 'The rig', meta: 'Sky-Watcher 72ED · Svbony SV165 guide scope + ZWO ASI662MC · Nikon D5300 · Star Adventurer · Raspberry Pi 4B',
       alt: 'The rig set up in a garden at night: a white Sky-Watcher 72ED refractor with a small guide scope and orange-capped ZWO camera alongside it, on a Star Adventurer mount with counterweight, a Nikon DSLR on the back and a Raspberry Pi in a yellow bag hanging from the tripod' },
   ];
   const photoIndex = new Map(PHOTOS.map((p, i) => [p.id, i]));
@@ -736,6 +736,11 @@
     lbImg.alt = p.alt;
     $('#lb-title').textContent = p.title;
     $('#lb-meta').textContent = p.meta;
+    const full = $('#lb-full');
+    if (!p.full && document.activeElement === full) $('#lb-next').focus(); // keep arrow keys working
+    full.hidden = !p.full;
+    if (p.full) full.href = `assets/photos/${p.id}-full.${p.full}`;
+    else full.removeAttribute('href');
     $('#lb-count').textContent = `${lbPos + 1} / ${PHOTOS.length}`;
     window.history.replaceState(null, '', `#photo=${p.id}`);
   }
