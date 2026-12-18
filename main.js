@@ -680,7 +680,7 @@
     { id: 'eclipse-totality', full: 'png', title: 'Totality', meta: ECLIPSE_GEAR,
       desc: "The corona, the Sun's outer atmosphere, shows only while the Moon covers the whole disc.",
       alt: "The Moon's black disc surrounded by the glowing white-gold corona during totality" },
-    { id: 'eclipse-hdr', full: 'png', title: 'HDR corona', meta: `${ECLIPSE_GEAR} · HDR merge`,
+    { id: 'eclipse-hdr', full: 'jpg', title: 'HDR corona', meta: `${ECLIPSE_GEAR} · HDR merge`,
       desc: 'Several exposures merged so the bright inner corona and the faint outer streamers fit in one frame.',
       alt: 'HDR image of the solar corona, with long streamers radiating around the dark Moon' },
     { id: 'eclipse-diamond-ring', full: 'png', title: 'Diamond ring', meta: ECLIPSE_GEAR,
